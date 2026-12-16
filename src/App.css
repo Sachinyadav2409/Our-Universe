@@ -1,0 +1,51 @@
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  margin: 0;
+  min-height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+button {
+  font: inherit;
+}
+
+.next-screen {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 25px;
+  color: #f9e9e7;
+  background: linear-gradient(145deg, #160b11, #4a1b30);
+}
+
+.next-content h1 {
+  font: 42px Georgia, serif;
+}
+
+.next-content p {
+  color: #e8b7c1;
+}
+
+.next-content h2 {
+  font: italic 27px Georgia, serif;
+}
+
+.eyebrow {
+  letter-spacing: 3px;
+  font-size: 10px;
+}
+
+.heart-divider {
+  color: #e8b7c1;
+  font-size: 30px;
+  margin: 30px;
+}

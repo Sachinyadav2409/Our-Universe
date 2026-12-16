@@ -1,0 +1,119 @@
+
+.letter-screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px 20px;
+  background:
+    radial-gradient(circle at top left, #f8dce4, transparent 45%),
+    linear-gradient(135deg, #f8edf0, #eadce5, #f6e8df);
+  color: #542d3b;
+  font-family: Georgia, serif;
+}
+
+.letter-content {
+  width: 100%;
+  max-width: 680px;
+  padding: 65px 55px;
+  text-align: center;
+  background: rgba(255, 250, 248, 0.88);
+  border: 1px solid rgba(174, 115, 132, 0.25);
+  border-radius: 8px;
+  box-shadow: 0 25px 80px rgba(91, 48, 64, 0.15);
+  animation: letterAppear 1s ease both;
+}
+
+.letter-content .eyebrow {
+  display: block;
+  margin-bottom: 30px;
+  color: #ad7183;
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 4px;
+}
+
+.letter-envelope {
+  font-size: 55px;
+  margin-bottom: 20px;
+  animation: envelopeFloat 3s ease-in-out infinite;
+}
+
+.letter-content h1 {
+  font-size: clamp(36px, 6vw, 55px);
+  font-weight: normal;
+  margin: 15px 0 30px;
+}
+
+.letter-content p {
+  max-width: 510px;
+  margin: 18px auto;
+  font-size: 17px;
+  line-height: 1.9;
+  color: #76515d;
+}
+
+.letter-content h2 {
+  margin-top: 35px;
+  font-size: 20px;
+  font-weight: normal;
+}
+
+.letter-content .signature {
+  font-size: 25px;
+  font-style: italic;
+  color: #a34e6b;
+}
+
+.letter-button {
+  margin-top: 35px;
+  padding: 15px 30px;
+  border: 1px solid #a65d76;
+  border-radius: 30px;
+  background: #a65d76;
+  color: white;
+  font-size: 13px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.letter-button:hover {
+  background: #793e55;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(121, 62, 85, 0.2);
+}
+
+.letter-button span {
+  margin-left: 8px;
+}
+
+@keyframes letterAppear {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes envelopeFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@media (max-width: 600px) {
+  .letter-content {
+    padding: 45px 25px;
+  }
+
+  .letter-content p {
+    font-size: 15px;
+  }
+}
